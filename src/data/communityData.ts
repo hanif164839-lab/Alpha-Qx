@@ -51,8 +51,8 @@ export interface PolicyDocument {
   sections: { heading: string; body: string }[];
 }
 
-export const HERO_IMAGE = '/src/assets/images/hero_study_desk_1797973333174.jpg';
-export const COMMUNITY_IMAGE = '/src/assets/images/community_workspace_1797973334770.jpg';
+export const HERO_IMAGE = '/images/hero_study_desk_1797973333174.jpg';
+export const COMMUNITY_IMAGE = '/images/community_workspace_1797973334770.jpg';
 
 export const OFFICIAL_CHANNELS: ChannelItem[] = [
   {
@@ -117,7 +117,7 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     summary:
       'যেকোনো বিশ্লেষণের আগে সুইং হাই, সুইং লো, রেঞ্জ বাউন্ডারি এবং উচ্চতর টাইমফ্রেমের প্রেক্ষাপট কীভাবে পড়তে হয় তা শিখুন।',
     outcome: 'অপ্রয়োজনীয় ইন্ডিকেটর ছাড়াই পরিষ্কারভাবে চার্টের কাঠামো বোঝা।',
-    image: '/src/assets/images/curriculum_structure_1797973335403.jpg',
+    image: '/images/curriculum_structure_1797973335403.jpg',
     imageAlt: 'সাদা গ্রাফ পেপারে স্টিল স্কেল ও পেন্সিলে আঁকা জ্যামিতিক স্ট্রাকচারাল লাইন',
     spanWide: true,
     topics: [
@@ -160,7 +160,7 @@ export const CURRICULUM_MODULES: CurriculumModule[] = [
     summary:
       'ফলাফলের বাইরে গিয়ে সিদ্ধান্তের মান, নিয়ম মেনে চলা এবং মানসিক প্রতিক্রিয়া পর্যালোচনার একটি সহজ লিখিত পদ্ধতি তৈরি করুন।',
     outcome: 'সাপ্তাহিক পর্যালোচনার মাধ্যমে নিজের বিশ্লেষণ প্রক্রিয়াকে নিরপেক্ষভাবে যাচাই করা।',
-    image: '/src/assets/images/curriculum_journal_1797973333156.jpg',
+    image: '/images/curriculum_journal_1797973333156.jpg',
     imageAlt: 'কাঠের টেবিলে খোলা গ্রিড স্টাডি জার্নাল, কলম ও চশমা',
     spanWide: true,
     topics: [
