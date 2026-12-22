@@ -1,0 +1,6 @@
+{
+  "name": "Alpha Qx",
+  "description": "Independent market analysis and risk literacy learning community focused on structured chart study, disciplined journaling, and educational discussions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
